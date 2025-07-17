@@ -56,7 +56,7 @@ The application follows an integrated client-server architecture:
 ## 🚀 Installation and Setup
 1.  First, clone this repository:
     ```bash
-    git clone <YOUR_REPOSITORY_URL>
+    git clone https://github.com/mohammadhasanii/ZireZamin.git
     ```
 2.  Navigate into the project folder and install the dependencies:
     ```bash
